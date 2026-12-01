@@ -27,3 +27,9 @@ Now ask an AI to write code for Task 1 and Task 2. Compare your code to the AI's
 Look at [Aidan's giant list of APIs](https://github.com/aodhanlutetiae/data_journalism_jomec/blob/main/wk_09_scraping_apis/api_list_2026.md) and with AI assistance, build something that uses one of them. Challenge yourself to use one of the more complicated APIs (perhaps one that requires authentication keys). Can you build something complex that uses multiple queries, or uses user input to change how the API is queried?
 
 __!Caution - if you do use an API that requires authentication, remember not to commit your keys to the git repository!__
+
+**What we used**
+
+- [Guardian](https://open-platform.theguardian.com/)
+- [Global fishing watch](https://globalfishingwatch.org/our-apis/)
+- [Spotify API](https://developer.spotify.com/documentation/web-api) - requires premium account
